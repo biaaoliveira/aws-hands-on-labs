@@ -27,6 +27,8 @@ Uma VPC pertence a uma região, enquanto cada sub-rede pertence a uma única zon
 
 Exemplo de arquitetura com sub-redes públicas e privadas.
 
+![Arquitetura VPC e sub-redes](./images/image1.png)
+
 ## **2. Conectividade com a internet**
 
 | Serviço                | Função                                                                                                        |
@@ -53,6 +55,9 @@ Exemplo de arquitetura com sub-redes públicas e privadas.
 - Stateful: lembra da conexão.
 - Stateless: não lembra da conexão.
 
+![Comparação entre NACL e Security Group](./images/image2.png)
+
+
 ## **4. Recursos adicionais da VPC**
 
 | Serviço         | Finalidade                                                                       |
@@ -68,13 +73,8 @@ Exemplo de arquitetura com sub-redes públicas e privadas.
 
 Conectam a infraestrutura local (on-premises) à infraestrutura da AWS.
 
-Site-to-Site VPN
+![Site-to-Site VPN e Direct Connect](./images/image3.png)
 
-Conexão criptografada pela internet
-
-AWS Direct Connect
-
-Conexão de rede dedicada
 
 | Serviço             | Finalidade                                                          |
 | ------------------- | ------------------------------------------------------------------- |
@@ -112,9 +112,8 @@ Pode armazenar conteúdo em cache, reduzindo a necessidade de acessar repetidame
 
 ### **Global Accelerator x CloudFront**
 
-**CloudFront**
+![Comparação entre Global Accelerator e CloudFront](./images/image4.png)
 
-**Global Accelerator**
 
 | Característica                              | CloudFront              | Global Accelerator                |
 | ------------------------------------------- | ----------------------- | --------------------------------- |
@@ -135,7 +134,7 @@ Pode armazenar conteúdo em cache, reduzindo a necessidade de acessar repetidame
 
 ## **8. Arquitetura de uma aplicação global**
 
-Exemplo conceitual de aplicação global com múltiplas regiões, baixa latência e alta disponibilidade.
+![Arquitetura de aplicações globais na AWS](./images/image5.png)
 
 ## **9. Resumo: qual serviço de rede usar na prova?**
 
