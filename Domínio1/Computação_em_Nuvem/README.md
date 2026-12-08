@@ -1,4 +1,3 @@
-
 # AWS Cloud Practitioner — Domínio 1
 
 ## Conceitos de Computação em Nuvem
