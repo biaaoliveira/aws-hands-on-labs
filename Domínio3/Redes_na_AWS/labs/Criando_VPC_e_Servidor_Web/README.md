@@ -98,9 +98,7 @@ Durante essa etapa, também são criados:
 - Public Subnet 1;
 - Private Subnet 1.
 
-<!-- Adicionar captura da configuração da VPC -->
-
-<!-- Adicionar captura da VPC criada -->
+![VPC Criada](/Domínio3/Redes_na_AWS/labs/Criando_VPC_e_Servidor_Web/vpc.PNG)
 
 ### 5.2. Criação das sub-redes adicionais
 
@@ -121,7 +119,7 @@ Na criação das sub-redes adicionais, o laboratório utiliza a opção `No pref
 
 Cada sub-rede possui seu próprio intervalo de endereços IP e está inteiramente localizada em uma única zona de disponibilidade.
 
-<!-- Adicionar captura das quatro sub-redes -->
+![Sub-redes](/Domínio3/Redes_na_AWS/labs/Criando_VPC_e_Servidor_Web/Sub-redes.PNG)
 
 ### 5.3. Configuração das tabelas de rotas
 
@@ -145,7 +143,7 @@ Responsável pelo roteamento das sub-redes públicas.
 
 A rota `0.0.0.0/0` direcionada ao Internet Gateway caracteriza essas sub-redes como públicas.
 
-<!-- Adicionar captura da Public Route Table -->
+![Public Route Table](/Domínio3/Redes_na_AWS/labs/Criando_VPC_e_Servidor_Web/Public_Route_Table.PNG)
 
 #### Private Route Table
 
@@ -163,7 +161,7 @@ Responsável pelo roteamento das sub-redes privadas.
 
 O NAT Gateway permite que recursos nas sub-redes privadas iniciem conexões com a internet sem permitir conexões externas não solicitadas por meio dele.
 
-<!-- Adicionar captura da Private Route Table -->
+![Private Route Table](/Domínio3/Redes_na_AWS/labs/Criando_VPC_e_Servidor_Web/Private_Route_Table.PNG)
 
 ### 5.4. Criação do Security Group
 
@@ -187,7 +185,7 @@ Essa regra permite que usuários externos acessem o servidor web utilizando o pr
 
 A liberação da porta 80 para qualquer endereço IPv4 é utilizada especificamente para a finalidade deste laboratório.
 
-<!-- Adicionar captura do Security Group -->
+![Security Group](/Domínio3/Redes_na_AWS/labs/Criando_VPC_e_Servidor_Web/Security_Group.PNG)
 
 ### 5.5. Implantação da instância EC2
 
@@ -206,7 +204,6 @@ Com a infraestrutura de rede configurada, é criada uma instância Amazon EC2 pa
 
 A instância é implantada em uma sub-rede pública para permitir que o servidor web seja acessado pela internet.
 
-<!-- Adicionar captura da configuração da EC2 -->
 
 ### 5.6. Configuração do servidor web com User Data
 
@@ -232,8 +229,6 @@ Neste laboratório, o script disponibilizado pelo curso é responsável por:
 
 A utilização do User Data elimina a necessidade de acessar manualmente a instância para realizar essas configurações iniciais.
 
-<!-- Adicionar captura do User Data -->
-
 ## 6. Validação da infraestrutura
 
 Após a inicialização da instância EC2, é necessário verificar:
@@ -245,7 +240,7 @@ Após a inicialização da instância EC2, é necessário verificar:
 - Existência de um endereço IPv4 público.
 - Associação com o Web Security Group.
 
-<!-- Adicionar captura da instância em execução -->
+![EC2](/Domínio3/Redes_na_AWS/labs/Criando_VPC_e_Servidor_Web/ec2.PNG/)
 
 ### 6.1. Teste de conectividade
 
@@ -258,7 +253,7 @@ Para validar o funcionamento do servidor web:
 
 A exibição da página confirma o funcionamento da comunicação entre a internet e o servidor web.
 
-<!-- Adicionar captura da aplicação funcionando -->
+![Aplicação Funcionando](/Domínio3/Redes_na_AWS/labs/Criando_VPC_e_Servidor_Web/aplicacao.PNG)
 
 ## 7. Arquitetura final
 
