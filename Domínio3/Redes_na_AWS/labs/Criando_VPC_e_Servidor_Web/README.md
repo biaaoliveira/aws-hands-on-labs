@@ -32,6 +32,8 @@ Ao final, uma instância Amazon EC2 será configurada para hospedar um servidor 
 - Automatizar a configuração de um servidor web utilizando User Data.
 - Validar a conectividade da aplicação pela internet.
 
+![Visualização da Arquitetura](/Domínio3/Redes_na_AWS/labs/Criando_VPC_e_Servidor_Web/image2.PNG)
+
 ## 3. Serviços e recursos utilizados
 
 | Serviço ou recurso | Finalidade |
@@ -52,7 +54,7 @@ Ao final, uma instância Amazon EC2 será configurada para hospedar um servidor 
 
 A arquitetura proposta é composta por uma VPC, quatro sub-redes distribuídas entre duas zonas de disponibilidade, componentes de roteamento e uma instância EC2 hospedando um servidor web em uma sub-rede pública.
 
-<!-- Adicionar imagem da arquitetura proposta -->
+![imagem](/Domínio3/Redes_na_AWS/labs/Criando_VPC_e_Servidor_Web/image1.PNG)
 
 ### Fluxo de comunicação
 
@@ -272,8 +274,6 @@ A infraestrutura prevista ao final do laboratório é composta por:
 - 1 Security Group personalizado;
 - 1 instância Amazon EC2;
 - 1 servidor web Apache.
-
-<!-- Adicionar imagem da arquitetura final -->
 
 ## 8. Conhecimentos desenvolvidos
 
