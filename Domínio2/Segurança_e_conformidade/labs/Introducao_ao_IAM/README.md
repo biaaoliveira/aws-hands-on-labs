@@ -36,16 +36,16 @@ Durante o laboratório, serão analisados usuários, grupos e políticas de aces
 
 Antes de iniciar o laboratório, revisar os seguintes conceitos:
 
-- [ ] AWS IAM.
-- [ ] IAM Users.
-- [ ] IAM Groups.
-- [ ] IAM Policies.
-- [ ] Managed Policies.
-- [ ] Inline Policies.
-- [ ] Autenticação e autorização.
-- [ ] Estrutura JSON das políticas IAM.
-- [ ] Princípio do menor privilégio.
-- [ ] Amazon S3 e Amazon EC2.
+- [X] AWS IAM.
+- [X] IAM Users.
+- [X] IAM Groups.
+- [X] IAM Policies.
+- [X] Managed Policies.
+- [X] Inline Policies.
+- [X] Autenticação e autorização.
+- [X] Estrutura JSON das políticas IAM.
+- [X] Princípio do menor privilégio.
+- [X] Amazon S3 e Amazon EC2.
 
 [Consultar resumo teórico de Segurança e Conformidade](../../README.md)
 
