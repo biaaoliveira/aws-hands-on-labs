@@ -21,7 +21,7 @@ e acessar instâncias EC2 de forma segura.
 - **Domínio:** 3 — Tecnologia e Serviços de Nuvem
 - **Tópico:** Integração, Monitoramento e Implantação
 - **Duração estimada:** 30 minutos
-- **Status:** Em desenvolvimento
+- **Status:** Concluído
 
 ## 2. Objetivos
 
@@ -37,19 +37,19 @@ e acessar instâncias EC2 de forma segura.
 
 Antes de iniciar o laboratório:
 
-- [ ] AWS Systems Manager
-- [ ] SSM Agent
-- [ ] Managed Nodes
-- [ ] Fleet Manager
-- [ ] Inventory
-- [ ] Run Command
-- [ ] SSM Documents
-- [ ] Parameter Store
-- [ ] Session Manager
-- [ ] IAM Roles e Policies
-- [ ] Security Groups
-- [ ] AWS CLI
-- [ ] AWS CloudTrail
+- [X] AWS Systems Manager
+- [X] SSM Agent
+- [X] Managed Nodes
+- [X] Fleet Manager
+- [X] Inventory
+- [X] Run Command
+- [X] SSM Documents
+- [X] Parameter Store
+- [X] Session Manager
+- [X] IAM Roles e Policies
+- [X] Security Groups
+- [X] AWS CLI
+- [X] AWS CloudTrail
 
 ### Materiais de estudo
 
@@ -82,7 +82,7 @@ pelo AWS Systems Manager.
 O SSM Agent está instalado e registrado no serviço,
 permitindo a execução das atividades propostas.
 
-<!-- Adicionar captura da infraestrutura inicial -->
+![Arquitetura Inicial](/Domínio3/Integração_Monitoramento_E_Implantação/labs/Utilizando_AWS_Systems_Manager/images/arquitetura_inicial.PNG)
 
 ## 6. Desenvolvimento do laboratório
 
@@ -108,9 +108,7 @@ Systems Manager > Fleet Manager > Setup Inventory
 Após a criação da associação, será possível consultar
 informações sobre os aplicativos instalados na instância.
 
-<!-- Adicionar captura da associação de inventário -->
-
-<!-- Adicionar captura dos softwares instalados -->
+![instance](Domínio3\Integração_Monitoramento_E_Implantação\labs\Utilizando_AWS_Systems_Manager\images\instance.PNG)
 
 #### Conceito aplicado
 
@@ -150,10 +148,6 @@ O documento SSM executa um script responsável por:
 - Instalar a aplicação web.
 - Inicializar o servidor web.
 
-<!-- Adicionar captura do documento SSM -->
-
-<!-- Adicionar captura da execução do Run Command -->
-
 #### Validação
 
 Após a execução, o status esperado do comando é Success.
@@ -161,9 +155,9 @@ Após a execução, o status esperado do comando é Success.
 A aplicação deverá estar disponível por meio do endereço
 IP público da instância EC2.
 
-<!-- Adicionar captura do status Success -->
+![run command](Domínio3\Integração_Monitoramento_E_Implantação\labs\Utilizando_AWS_Systems_Manager\images\run_command.PNG)
 
-<!-- Adicionar captura da aplicação instalada -->
+![app](Domínio3\Integração_Monitoramento_E_Implantação\labs\Utilizando_AWS_Systems_Manager\images\app.PNG)
 
 #### Conceito aplicado
 
@@ -193,7 +187,7 @@ Systems Manager > Parameter Store > Create parameter
 | Type | String |
 | Value | True |
 
-<!-- Adicionar captura da criação do parâmetro -->
+![create parameter](Domínio3\Integração_Monitoramento_E_Implantação\labs\Utilizando_AWS_Systems_Manager\images\create_parameter.PNG)
 
 A aplicação consulta o Parameter Store para verificar
 se a funcionalidade beta deve ser disponibilizada.
@@ -208,9 +202,9 @@ Após a criação do parâmetro:
 
 - Aplicação exibindo três gráficos.
 
-<!-- Adicionar captura da aplicação antes -->
+![antes](Domínio3\Integração_Monitoramento_E_Implantação\labs\Utilizando_AWS_Systems_Manager\images\app.PNG)
 
-<!-- Adicionar captura da aplicação depois -->
+![depois](Domínio3\Integração_Monitoramento_E_Implantação\labs\Utilizando_AWS_Systems_Manager\images\parameter.PNG)
 
 #### Conceito aplicado
 
@@ -237,9 +231,9 @@ Systems Manager > Session Manager > Start session
 Selecionar a instância Managed Instance e iniciar
 uma sessão pelo navegador.
 
-<!-- Adicionar captura da seleção da instância -->
+![seleção da instância](Domínio3\Integração_Monitoramento_E_Implantação\labs\Utilizando_AWS_Systems_Manager\images\terminal1.PNG)
 
-<!-- Adicionar captura do terminal -->
+![seleção da instância](Domínio3\Integração_Monitoramento_E_Implantação\labs\Utilizando_AWS_Systems_Manager\images\terminal2.PNG)
 
 #### Consultar arquivos da aplicação
 
@@ -250,7 +244,6 @@ ls /var/www/html
 Esse comando lista os arquivos da aplicação web
 instalada na instância.
 
-<!-- Adicionar captura dos arquivos -->
 
 #### Consultar informações da instância
 
@@ -263,8 +256,6 @@ aws ec2 describe-instances
 
 O comando retorna informações das instâncias EC2
 em formato JSON, conforme as permissões disponíveis.
-
-<!-- Adicionar captura da saída JSON -->
 
 #### Conceito aplicado
 
@@ -322,18 +313,18 @@ o Parameter Store.
 
 ## 9. Checklist de execução
 
-- [ ] Instância gerenciada identificada.
-- [ ] Associação de inventário criada.
-- [ ] Softwares instalados consultados.
-- [ ] Documento SSM identificado.
-- [ ] Run Command executado.
-- [ ] Aplicação web validada.
-- [ ] Parâmetro criado no Parameter Store.
-- [ ] Funcionalidade beta ativada.
-- [ ] Sessão iniciada pelo Session Manager.
-- [ ] Arquivos da aplicação consultados.
-- [ ] Comando AWS CLI executado.
-- [ ] Laboratório finalizado.
+- [X] Instância gerenciada identificada.
+- [X] Associação de inventário criada.
+- [X] Softwares instalados consultados.
+- [X] Documento SSM identificado.
+- [X] Run Command executado.
+- [X] Aplicação web validada.
+- [X] Parâmetro criado no Parameter Store.
+- [X] Funcionalidade beta ativada.
+- [X] Sessão iniciada pelo Session Manager.
+- [X] Arquivos da aplicação consultados.
+- [X] Comando AWS CLI executado.
+- [X] Laboratório finalizado.
 
 ## 10. Conhecimentos desenvolvidos
 
@@ -348,26 +339,7 @@ o Parameter Store.
 - Auditoria de atividades.
 - Utilização da AWS CLI.
 
-## 11. Aplicação em Engenharia de Dados
-
-O AWS Systems Manager pode auxiliar na administração
-de ambientes de processamento de dados hospedados
-em instâncias EC2.
-
-Exemplos de utilização:
-
-- Instalar dependências de pipelines de dados.
-- Atualizar bibliotecas Python.
-- Verificar versões de softwares.
-- Armazenar parâmetros de configuração de pipelines.
-- Executar scripts em instâncias gerenciadas.
-- Investigar falhas de processamento.
-- Acessar servidores sem expor a porta SSH.
-
-Esses exemplos representam aplicações complementares
-dos conceitos estudados no laboratório.
-
-## 12. Boas práticas
+## 11. Boas práticas
 
 - Aplicar o princípio do menor privilégio.
 - Priorizar o Session Manager quando aplicável.
@@ -402,4 +374,3 @@ de ambientes seguros, automatizados e escaláveis.
 - AWS Training and Certification — Using AWS Systems Manager.
 
 ---
-
